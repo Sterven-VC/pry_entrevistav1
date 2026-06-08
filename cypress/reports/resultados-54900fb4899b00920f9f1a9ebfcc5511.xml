@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="1.401" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-06-07T23:58:25" tests="0" file="cypress\e2e\api\gestion_usuario_petstore.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Gestion de usuario en PetStore" timestamp="2026-06-07T23:58:25" tests="1" time="1.399" failures="0">
+    <testcase name="Gestion de usuario en PetStore crea, consulta, actualiza y elimina un usuario" time="1.386" classname="crea, consulta, actualiza y elimina un usuario">
+    </testcase>
+  </testsuite>
+</testsuites>

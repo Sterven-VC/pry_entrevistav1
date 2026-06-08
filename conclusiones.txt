@@ -1,0 +1,16 @@
+Conclusiones
+
+-Use Cypress para cubrir los dos ejercicios en un solo proyecto. 
+Me parecio lo mas ordenado porque se instala una vez y se ejecuta con los mismos comandos.
+
+-En OpenCart probe el flujo de compra como invitado. 
+Al inicio use productos visibles en la pagina principal, pero algunos quedaban marcados sin stock en el carrito. 
+Por eso cambie a HTC Touch HD e iPod Classic, que permiten continuar el checkout.
+
+-OpenCart carga recursos externos del demo que no forman parte de la compra. 
+La prueba controla ese ruido y valida el mensaje final: Your order has been placed!
+
+-En PetStore se cubrio el ciclo completo del usuario: crear, buscar, actualizar, buscar de nuevo y eliminar.
+ El username se genera con una marca de tiempo para que una ejecucion no choque con otra.
+
+-La prueba API valida datos de respuesta, no solo codigos HTTP. Tambien guarda las respuestas principales como evidencia.

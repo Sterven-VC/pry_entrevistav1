@@ -1,0 +1,12 @@
+{
+  "nombre": "Luis",
+  "apellido": "Rojas",
+  "correo": "luis.rojas.qa@example.com",
+  "telefono": "987654321",
+  "direccion": "Av. Javier Prado 123",
+  "ciudad": "Lima",
+  "codigoPostal": "15036",
+  "pais": "Peru",
+  "region": "Lima",
+  "productos": ["HTC Touch HD", "iPod Classic"]
+}

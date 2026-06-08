@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="11.302" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-06-07T23:58:11" tests="0" file="cypress\e2e\web\flujo_compra_invitado.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Compra como invitado en OpenCart" timestamp="2026-06-07T23:58:11" tests="1" time="11.297" failures="0">
+    <testcase name="Compra como invitado en OpenCart agrega dos productos y finaliza la compra" time="11.198" classname="agrega dos productos y finaliza la compra">
+    </testcase>
+  </testsuite>
+</testsuites>

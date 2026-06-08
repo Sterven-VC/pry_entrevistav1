@@ -1,0 +1,17 @@
+{
+  "name": "pry_entrevista",
+  "version": "1.0.0",
+  "description": "prueba tecnica",
+  "scripts": {
+    "test": "cypress run",
+    "test:web": "cypress run --spec \"cypress/e2e/web/**/*.cy.js\"",
+    "test:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.js\"",
+    "cy:open": "cypress open"
+  },
+  "keywords": [],
+  "author": "Steven Vera Carranza",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.16.0"
+  }
+}

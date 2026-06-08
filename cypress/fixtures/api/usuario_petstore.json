@@ -1,0 +1,14 @@
+{
+  "id": 7012026,
+  "usernameBase": "usuario_prueba_peru",
+  "firstName": "Luis",
+  "lastName": "Rojas",
+  "email": "luis.rojas.qa@example.com",
+  "password": "ClavePrueba123",
+  "phone": "987654321",
+  "userStatus": 1,
+  "actualizacion": {
+    "firstName": "Luis Alberto",
+    "email": "luis.alberto.rojas.qa@example.com"
+  }
+}

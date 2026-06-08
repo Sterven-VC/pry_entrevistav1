@@ -1,0 +1,65 @@
+{
+  "usuarioInicial": {
+    "id": 1780876705589,
+    "firstName": "Luis",
+    "lastName": "Rojas",
+    "email": "luis.rojas.qa@example.com",
+    "password": "ClavePrueba123",
+    "phone": "987654321",
+    "userStatus": 1,
+    "username": "usuario_prueba_peru_1780876705589"
+  },
+  "usuarioActualizado": {
+    "id": 1780876705589,
+    "firstName": "Luis Alberto",
+    "lastName": "Rojas",
+    "email": "luis.alberto.rojas.qa@example.com",
+    "password": "ClavePrueba123",
+    "phone": "987654321",
+    "userStatus": 1,
+    "username": "usuario_prueba_peru_1780876705589"
+  },
+  "respuestas": {
+    "creacion": {
+      "code": 200,
+      "type": "unknown",
+      "message": "1780876705589"
+    },
+    "busquedaInicial": {
+      "id": 1780876705589,
+      "username": "usuario_prueba_peru_1780876705589",
+      "firstName": "Luis",
+      "lastName": "Rojas",
+      "email": "luis.rojas.qa@example.com",
+      "password": "ClavePrueba123",
+      "phone": "987654321",
+      "userStatus": 1
+    },
+    "actualizacion": {
+      "code": 200,
+      "type": "unknown",
+      "message": "1780876705589"
+    },
+    "busquedaActualizada": {
+      "id": 1780876705589,
+      "username": "usuario_prueba_peru_1780876705589",
+      "firstName": "Luis Alberto",
+      "lastName": "Rojas",
+      "email": "luis.alberto.rojas.qa@example.com",
+      "password": "ClavePrueba123",
+      "phone": "987654321",
+      "userStatus": 1
+    },
+    "eliminacion": {
+      "code": 200,
+      "type": "unknown",
+      "message": "usuario_prueba_peru_1780876705589"
+    },
+    "busquedaEliminada": {
+      "code": 1,
+      "type": "error",
+      "message": "User not found"
+    }
+  },
+  "fechaEjecucion": "2026-06-07T23:58:26.934Z"
+}
